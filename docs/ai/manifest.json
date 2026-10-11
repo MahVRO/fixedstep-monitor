@@ -1,7 +1,7 @@
 {
   "schema_version": "fixedstep-quotes-v1",
-  "snapshot_id": "de6d0cdb-5470-4d4d-bf26-e4ebdb54668e",
-  "generated_at": "2026-10-11T14:21:16.936Z",
+  "snapshot_id": "a9c92153-632d-4616-960c-13a31a8ab152",
+  "generated_at": "2026-12-12T17:21:02.875Z",
   "timezone": "UTC",
   "collector_clock_basis": "utc_serialized_host_clock_synchronization_not_asserted",
   "timezone_applies_to": [
@@ -19,22 +19,22 @@
     "expected_collection_interval_seconds": 10,
     "expected_publish_interval_seconds": 600,
     "source_stale_after_seconds": 45,
-    "collected_at": "2026-10-11T14:21:16.808Z",
-    "collection_age_seconds": 0.128844
+    "collected_at": "2026-12-12T17:21:02.280Z",
+    "collection_age_seconds": 0.595775
   },
   "coverage": {
-    "quote_samples": 561,
-    "stored_quote_samples": 561,
+    "quote_samples": 17728,
+    "stored_quote_samples": 505661,
     "maximum_public_samples": 18000,
     "maximum_public_json_bytes": 3500000,
     "sampling_policy": "10-second source samples for the latest 24 hours; last observed sample per collector first-observation host-clock minute through day 7; last observed sample per collector first-observation host-clock hour through day 90; older samples are not published; raw MT5 time does not control retention; no interpolation",
     "chart_time_basis": "collector_first_observation_host_clock",
-    "history_generated_at": "2026-10-11T14:21:16.936Z",
-    "history_snapshot_id": "de6d0cdb-5470-4d4d-bf26-e4ebdb54668e",
-    "collection_start_at": "2026-10-11T10:54:53.830Z",
-    "collection_end_at": "2026-10-11T14:21:16.877Z",
-    "mt5_reported_start_at": "2026-10-11T13:56:10.365Z",
-    "mt5_reported_end_at": "2026-10-11T17:21:16.365Z"
+    "history_generated_at": "2026-12-12T17:21:02.875Z",
+    "history_snapshot_id": "a9c92153-632d-4616-960c-13a31a8ab152",
+    "collection_start_at": "2026-10-11T10:55:53.652Z",
+    "collection_end_at": "2026-12-12T17:21:02.288Z",
+    "mt5_reported_start_at": "2026-10-11T13:57:10.365Z",
+    "mt5_reported_end_at": "2026-12-12T19:21:01.375Z"
   },
   "page": "https://mahvro.github.io/fixedstep-monitor/ai/",
   "datasets": [
@@ -59,14 +59,14 @@
         "timezone",
         "timezone_applies_to"
       ],
-      "size_bytes": 2509,
-      "sha256": "1153a64c48422eb180927dcf175b669bf1ed79e0d11d42652bc5af58a93a5e67"
+      "size_bytes": 2513,
+      "sha256": "840a6020e11276c960bea70f5f440b2c6e042d497f8d3decad3114fff57fca65"
     },
     {
       "title": "Quote history",
       "format": "json",
       "url": "https://mahvro.github.io/fixedstep-monitor/ai/data/quotes.json",
-      "row_count": 561,
+      "row_count": 17728,
       "available_fields": [
         "collected_at",
         "tick_at",
@@ -77,14 +77,14 @@
         "spread",
         "spread_points"
       ],
-      "size_bytes": 95634,
-      "sha256": "2af0731edf7a80cf03f0ba32b7d8ac295a78070addbd9a9d4038ecb22c9a69c0"
+      "size_bytes": 2949572,
+      "sha256": "e4194377206dd5622c23c2e6f36885a55774b46144e76a9e3bda93f975ba1706"
     },
     {
       "title": "Quote history",
       "format": "csv",
       "url": "https://mahvro.github.io/fixedstep-monitor/ai/data/quotes.csv",
-      "row_count": 561,
+      "row_count": 17728,
       "available_fields": [
         "collected_at",
         "tick_at",
@@ -95,8 +95,8 @@
         "spread",
         "spread_points"
       ],
-      "size_bytes": 45500,
-      "sha256": "cfd21bf65d4a151df859f5645d4a09dc3a4cfc887b88dcbe09a686989061cd8e"
+      "size_bytes": 1440239,
+      "sha256": "0be5ecdb19e6cbd011a961d0fd8e17791795823f5737e5bb3214cc4f431e8a40"
     }
   ],
   "charts": [
@@ -104,15 +104,15 @@
       "title": "FixedStep0.5 bid, mid and ask",
       "format": "svg",
       "url": "https://mahvro.github.io/fixedstep-monitor/ai/charts/fixedstep-price.svg",
-      "size_bytes": 26101,
-      "sha256": "42f822739e63496aec9e0e73110efadbc7ec970929be2a62edd366f723ffe062"
+      "size_bytes": 796583,
+      "sha256": "8dc1cc9bc9d8b91168a0029978714be99ae69af38cdc41677e77d254124d9647"
     },
     {
       "title": "FixedStep0.5 spread",
       "format": "svg",
       "url": "https://mahvro.github.io/fixedstep-monitor/ai/charts/fixedstep-spread.svg",
-      "size_bytes": 9920,
-      "sha256": "5a8e6f6e374bcb505695cf59ce9e658f40e92a0842cee6a9e3970ec12c249bf1"
+      "size_bytes": 266648,
+      "sha256": "45468cd9b679236084c65a528f677ae8a45d3bbc67c04d890ebd5fdb3e1390b5"
     }
   ]
 }
